@@ -2,7 +2,7 @@
 This demo illustrates techniques for performing routine server-side maintenance operations in a PureMVC-based Microservice application.
 
 ## Screenshot
-![PureMVC JavaScript Demo: Employee Admin Microservice](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-JS-REST-EmployeeAdmin.jpg) 
+![PureMVC JavaScript Demo: Employee Admin Microservice](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-JS-REST-EmployeeAdmin.png) 
 
 ## Installation
 
@@ -12,13 +12,15 @@ docker-compose up
 
 ## Platforms / Technologies
 * [JavaScript](https://en.wikipedia.org/wiki/JavaScript)
+* [NodeJS](https://en.wikipedia.org/wiki/Node.js)
 * [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
 * [Docker](https://en.wikipedia.org/wiki/Docker_(software))
+* [Nginx](https://en.wikipedia.org/wiki/Nginx)
 * [Consul](https://en.wikipedia.org/wiki/Consul_(software))
 * [MySQL](https://en.wikipedia.org/wiki/MySQL)
 
 ## Status
-Production - [Version 1.0]()
+Production - [Version 1.0](https://github.com/PureMVC/puremvc-js-demo-microservice-employeeadmin/blob/master/VERSION)
 
 ## License
 * PureMVC JavaScript Demo - Microservice Employee Admin - Copyright © 2019 [Saad Shams](https://www.linkedin.com/in/muizz)
